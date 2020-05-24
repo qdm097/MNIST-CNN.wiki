@@ -11,4 +11,4 @@
 * Delta rule: https://en.wikipedia.org/wiki/Delta_rule
 * Debugging help: http://theorangeduck.com/page/neural-network-not-working
 <br>
-* The MNIST Dataset: http://yann.lecun.com/exdb/mnist/
+<ul> The MNIST Dataset: http://yann.lecun.com/exdb/mnist/
